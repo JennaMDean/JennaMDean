@@ -17,8 +17,8 @@ I bring more than five years of experience in accuracy-critical operations, comp
 ### [Geographic Growth Analysis](https://github.com/JennaMDean/madison-taylor-extension-company-dashboard)
 A focused SQL portfolio demonstration exploring geographic customer demand and instructor coverage using synthetic data. Demonstrates CTEs, conditional logic, data quality, and business interpretation.
 
-### Oasis Hotel Reservation & Management Database — in development
-An independent database implementation building on a collaborative graduate systems analysis project. Planned scope: PostgreSQL schema, room-type reservations, room assignment and housekeeping, folios, payment-status records, audit history, and reporting. Implementation and testing are in progress; this is not a deployed hotel system.
+### [Oasis Hotel Reservation & Management System](https://github.com/JennaMDean/JennaMDean/tree/main/projects/oasis-hotel)
+Completed graduate systems analysis and database design case study, with an independent PostgreSQL implementation underway. Explore the proposed relational model, business workflows, architecture assessment, and my contribution to the two-person team project. This is not a deployed hotel system.
 
 ## Education
 
